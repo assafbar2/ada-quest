@@ -23,6 +23,8 @@ The current MVP simulates compiler and proof feedback in the browser. That is in
 
 The next major milestone is a real Ada runner that can compile mission code with GNAT and, where appropriate, run GNATprove for SPARK checks.
 
+For more context, see [docs/gnat-gnatprove.md](docs/gnat-gnatprove.md).
+
 ## Try it locally
 
 Open `index.html` directly, or serve the folder locally:
@@ -64,7 +66,7 @@ Good first contributions include:
 - Prototype a GNAT compile runner
 - Prototype a GNATprove runner
 
-See [CONTRIBUTING.md](CONTRIBUTING.md), [ROADMAP.md](ROADMAP.md), and [docs/mission-format.md](docs/mission-format.md).
+See [CONTRIBUTING.md](CONTRIBUTING.md), [ROADMAP.md](ROADMAP.md), [docs/mission-format.md](docs/mission-format.md), and [docs/gnat-gnatprove.md](docs/gnat-gnatprove.md).
 
 ## Positioning
 

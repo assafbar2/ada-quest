@@ -23,6 +23,7 @@ Ada Quest should grow from a compelling static demo into a real Ada learning and
 - Return structured diagnostics to the browser
 - Add a safe execution boundary for untrusted code
 - Keep local-only and hosted-runner options separate
+- Use [docs/gnat-gnatprove.md](docs/gnat-gnatprove.md) as the initial integration model
 
 ## Milestone 4: SPARK proof path
 
