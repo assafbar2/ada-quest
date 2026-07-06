@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Ada Quest roadmap
+    url: https://github.com/assafbar2/ada-quest/blob/main/ROADMAP.md
+    about: Check the current direction before opening a larger proposal.

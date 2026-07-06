@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ada Quest</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-shell">
+        <header class="topbar" aria-label="Ada Quest workspace header">
+            <a class="brand" href="#lab" aria-label="Ada Quest home">
+                <span class="brand-mark" aria-hidden="true">AQ</span>
+                <span>
+                    <strong>Ada Quest</strong>
+                    <small>Software that keeps its promises</small>
+                </span>
+            </a>
+
+            <nav class="topnav" aria-label="Primary navigation">
+                <a href="#lab">Lab</a>
+                <a href="#kits">Kits</a>
+                <a href="#campaign">Campaign</a>
+            </nav>
+
+            <div class="top-actions" aria-label="Launch status">
+                <span class="status-pill">MVP live</span>
+                <button class="icon-button" id="copy-launch-btn" type="button" title="Copy launch line" aria-label="Copy launch line">
+                    <span aria-hidden="true">Copy</span>
+                </button>
+            </div>
+        </header>
+
+        <main>
+            <section class="workspace" id="lab" aria-labelledby="workspace-title">
+                <aside class="mission-rail" aria-label="Ada Quest missions">
+                    <div class="rail-heading">
+                        <p class="eyebrow">Start here</p>
+                        <h1 id="workspace-title">Fix a real systems bug before it ships.</h1>
+                        <p>Ada Quest turns Ada and SPARK into short, visual missions for people who write software close to hardware, protocols, money, or safety.</p>
+                    </div>
+
+                    <div class="mission-list" id="mission-list" role="list" aria-label="Choose a mission"></div>
+
+                    <div class="signal-panel" aria-label="Ada promise">
+                        <span class="signal-label">Positioning</span>
+                        <strong>Ada is the language for engineers who want the compiler to enforce intent.</strong>
+                        <p>Not retro. Not academic. A practical path from C footguns to checked contracts, bounded data, and proof-backed APIs.</p>
+                    </div>
+                </aside>
+
+                <section class="lab-panel" aria-label="Interactive Ada lab">
+                    <div class="lab-header">
+                        <div>
+                            <p class="eyebrow">Mission lab</p>
+                            <h2 id="mission-title">Packet Guard</h2>
+                        </div>
+                        <div class="lab-meta">
+                            <span id="mission-level">Beginner</span>
+                            <span id="mission-time">10 min</span>
+                        </div>
+                    </div>
+
+                    <div class="brief-grid">
+                        <article class="brief-card">
+                            <span>Problem</span>
+                            <p id="mission-problem"></p>
+                        </article>
+                        <article class="brief-card">
+                            <span>Ada idea</span>
+                            <p id="mission-idea"></p>
+                        </article>
+                        <article class="brief-card">
+                            <span>Goal</span>
+                            <p id="mission-goal"></p>
+                        </article>
+                    </div>
+
+                    <div class="editor-layout">
+                        <section class="editor-card" aria-label="Ada code editor">
+                            <div class="card-toolbar">
+                                <span id="file-name">packet_guard.adb</span>
+                                <div class="toolbar-actions">
+                                    <button id="reset-code-btn" type="button">Reset</button>
+                                    <button id="hint-btn" type="button">Hint</button>
+                                    <button id="solve-btn" type="button">Apply Fix</button>
+                                </div>
+                            </div>
+                            <textarea id="code-editor" spellcheck="false" aria-label="Ada code editor"></textarea>
+                        </section>
+
+                        <section class="verifier-card" aria-label="Verifier output">
+                            <div class="verifier-visual" aria-hidden="true">
+                                <div class="packet-track">
+                                    <span class="packet-byte">0</span>
+                                    <span class="packet-byte">1</span>
+                                    <span class="packet-byte">2</span>
+                                    <span class="packet-byte warn">3</span>
+                                    <span class="packet-byte">4</span>
+                                    <span class="packet-byte">5</span>
+                                    <span class="packet-byte pass">6</span>
+                                    <span class="packet-byte">7</span>
+                                </div>
+                                <div class="proof-line">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+                            </div>
+
+                            <div class="checklist" id="checklist" aria-label="Mission checks"></div>
+
+                            <button class="run-button" id="run-checks-btn" type="button">
+                                Run Ada Checks
+                            </button>
+
+                            <pre id="verifier-output" aria-live="polite"></pre>
+                        </section>
+                    </div>
+                </section>
+            </section>
+
+            <section class="kits-section" id="kits" aria-labelledby="kits-title">
+                <div class="section-heading">
+                    <p class="eyebrow">What we build next</p>
+                    <h2 id="kits-title">A path from browser curiosity to local Ada projects.</h2>
+                    <p>Each starter should install cleanly, compile with Alire, and make Ada feel useful before the first coffee goes cold.</p>
+                </div>
+
+                <div class="kit-grid" id="kit-grid"></div>
+            </section>
+
+            <section class="campaign-section" id="campaign" aria-labelledby="campaign-title">
+                <div class="section-heading">
+                    <p class="eyebrow">Market the movement</p>
+                    <h2 id="campaign-title">Lead with proof, not nostalgia.</h2>
+                    <p>The campaign sells Ada as a modern response to fragile systems code: readable, constrained, concurrent, and ready for proof when the stakes demand it.</p>
+                </div>
+
+                <div class="campaign-board">
+                    <article>
+                        <span>Audience</span>
+                        <h3>Embedded C and C++ developers</h3>
+                        <p>Show buffer bounds, units, ranges, and tasking with examples that mirror bugs they already know.</p>
+                    </article>
+                    <article>
+                        <span>Audience</span>
+                        <h3>Rust-curious systems builders</h3>
+                        <p>Invite comparison around contracts, deterministic readability, and SPARK proof instead of framing it as a language war.</p>
+                    </article>
+                    <article>
+                        <span>Audience</span>
+                        <h3>Security and verification teams</h3>
+                        <p>Make formal methods feel approachable with small wins: absence of runtime errors, preconditions, postconditions, and data invariants.</p>
+                    </article>
+                </div>
+
+                <div class="launch-plan" aria-label="Launch plan">
+                    <div>
+                        <span class="step-number">01</span>
+                        <strong>Publish five missions</strong>
+                        <p>Packet parser, unit-safe navigation, protected counter, SPARK stack, and C interop wrapper.</p>
+                    </div>
+                    <div>
+                        <span class="step-number">02</span>
+                        <strong>Ship one-command kits</strong>
+                        <p>Back every mission with a real Alire starter and a CI badge people can trust.</p>
+                    </div>
+                    <div>
+                        <span class="step-number">03</span>
+                        <strong>Run public proof demos</strong>
+                        <p>Short videos and posts: a bug appears, Ada rejects it, SPARK proves the repaired design.</p>
+                    </div>
+                    <div>
+                        <span class="step-number">04</span>
+                        <strong>Start the 30-day arc</strong>
+                        <p>Daily micro-lessons that turn curiosity into a finished, shareable Ada project.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="game.js"></script>
+</body>
+</html>

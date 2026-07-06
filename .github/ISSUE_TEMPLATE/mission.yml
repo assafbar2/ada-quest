@@ -1,0 +1,30 @@
+name: Mission idea
+description: Propose a new Ada or SPARK mission.
+title: "Mission: "
+labels: ["mission", "good first issue"]
+body:
+  - type: input
+    id: concept
+    attributes:
+      label: Ada or SPARK concept
+      placeholder: Constrained subtype, protected object, precondition, tasking...
+    validations:
+      required: true
+  - type: textarea
+    id: bug
+    attributes:
+      label: Real-world bug or risk
+      description: What problem should the mission help someone understand?
+    validations:
+      required: true
+  - type: textarea
+    id: learner-goal
+    attributes:
+      label: Learner goal
+      description: What should someone change or prove in the mission?
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes or references

@@ -1,0 +1,20 @@
+{
+  "name": "ada-quest",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Interactive Ada and SPARK missions for learning systems safety through small bugs.",
+  "scripts": {
+    "start": "python3 -m http.server 8765 --bind 127.0.0.1",
+    "test": "node scripts/validate-missions.js"
+  },
+  "keywords": [
+    "ada",
+    "spark",
+    "formal-methods",
+    "systems-programming",
+    "embedded",
+    "education"
+  ],
+  "author": "Assaf Barnir",
+  "license": "MIT"
+}

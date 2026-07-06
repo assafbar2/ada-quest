@@ -1,0 +1,34 @@
+name: Runner work
+description: Propose compile, proof, sandbox, or tooling work.
+title: "Runner: "
+labels: ["runner"]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What should the runner do?
+    validations:
+      required: true
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Scope
+      options:
+        - GNAT compile diagnostics
+        - GNATprove diagnostics
+        - sandboxing
+        - local runner
+        - hosted runner
+        - Alire integration
+    validations:
+      required: true
+  - type: textarea
+    id: safety
+    attributes:
+      label: Safety considerations
+      description: How should untrusted code be isolated?
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
